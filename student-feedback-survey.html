@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Student Feedback Survey</title>
+  </head>
+
+  <body>
+   <h1 id="title">Student Feedback Survey</h1> 
+   <p id="description">Your feedback helps us understand student experiences and improve campus life.</p>
+   <form id="feedback-survey">
+    <label id="name-label">Name</label>
+    <input id="name" type="text" required for="feedback-survey" placeholder="Enter Your Name"></br>
+    <label id="email-label">Email</label>
+    <input id="email" type="email" required for="feedback-survey" placeholder="Enter Your Mail"></br>
+    <label id="number-label">Age</label>
+    <input id="number" for="feedback-survey" type="number" min="2" max="9" placeholder="Age"></br>
+    <label>What is your current status?</label></br>
+    <select id="dropdown" for="feedback-survey" >
+      <option>Select your status </option>
+      <option>College Student</option>
+      <option>School Student</option>
+      <option>Graduate</option>
+      <option>Working Professional</option>
+
+    </select></br>
+    <label>How would you rate your overall college experience?</label></br>
+    <input type="radio" for="feedback-survey" value="Excellent" name="rating">Excellent
+    
+    <input type="radio" for="survey=form" value="Good" name="rating">Good
+    
+    <input type="radio" for="feedback-survey" value="average" name="rating">Average
+    <input type="radio" for="feedback-survey" value="poor" name="rating">Poor</br>
+    
+    <label>Which areas would you like to see improved? (Check all that apply)</label></br>
+    <input type="checkbox" for="feedback-survey" value="teaching">Teaching
+    
+    <input type="checkbox" for="feedback-survey" value="facilities">Campus Facilities
+    
+     <input type="checkbox" for="feedback-survey" value="placements">Placements
+     <input type="checkbox" for="feedback-survey" value="events">College Events</br>
+     
+     <label for="comments">Any suggestions for improvement?</label></br>
+     <textarea id="comments" for="feedback-survey" placeholder="Share Your Suggestions Here..."></textarea></br>
+     <button id="submit" for="feedback-survey" type="submit" value="submit">Submit</button>
+     
+     
+  
+    </form>
+  </body>
+</html>
